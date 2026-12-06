@@ -6,28 +6,28 @@ import { Eyebrow, SectionShell } from "./SectionPrimitives";
 
 export default function IntroSection() {
   return (
-    <section id="about" className="bg-[#F3F4F6] py-16 sm:py-20 lg:py-24">
+    <section id="about" className="bg-[#F1F1F1] py-12 sm:py-14 lg:py-16">
       <SectionShell>
         <motion.div
-          variants={staggerGroup(0.1)}
+          variants={staggerGroup(0.08)}
           initial="hidden"
           whileInView="visible"
           viewport={SECTION_VIEWPORT}
-          className="max-w-[1040px]"
+          className="max-w-[675px]"
         >
           <motion.div variants={fadeUp}>
-            <Eyebrow label="About Us" />
+            <Eyebrow label="What we do" />
           </motion.div>
 
           <motion.h2
             variants={fadeUp}
-            className="text-[24px] font-medium leading-[1.3] tracking-[-0.02em] text-[#111827] sm:text-[32px] lg:text-[38px]"
+            className="text-[20px] font-bold leading-[1.2] tracking-[-0.02em] text-[#1A1A1A] sm:text-[23px] lg:text-[25px]"
           >
             Designing Custom Closet Systems That Elevate Your Home:{" "}
-            <span className="font-normal text-[#4B5563]">
-              Smart Storage, Personalized Layouts, And Beautifully Crafted
-              Built-Ins For Modern Living
-            </span>
+            <span className="text-[#7A7A7A]">
+              Smart Storage, Personalized Layouts, And
+            </span>{" "}
+            Beautifully Crafted Built-Ins For Modern Living.
           </motion.h2>
         </motion.div>
       </SectionShell>
