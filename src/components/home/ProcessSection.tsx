@@ -3,7 +3,13 @@
 import Image from "next/image";
 import { motion } from "motion/react";
 import { PROCESS_STEPS } from "./data";
-import { fadeUp, imageReveal, SECTION_VIEWPORT, staggerGroup } from "./motion";
+import {
+  EASE_ARCHITECTURAL,
+  fadeUp,
+  imageReveal,
+  SECTION_VIEWPORT,
+  staggerGroup,
+} from "./motion";
 import { Eyebrow, SectionShell } from "./SectionPrimitives";
 
 export default function ProcessSection() {
@@ -27,45 +33,51 @@ export default function ProcessSection() {
             />
           </motion.div>
 
-          <motion.div
-            variants={staggerGroup(0.08)}
-            initial="hidden"
-            whileInView="visible"
-            viewport={SECTION_VIEWPORT}
-          >
-            <motion.div variants={fadeUp}>
-              <Eyebrow label="How It Works" />
+          <div>
+            <motion.div
+              variants={staggerGroup(0.08)}
+              initial="hidden"
+              whileInView="visible"
+              viewport={SECTION_VIEWPORT}
+            >
+              <motion.div variants={fadeUp}>
+                <Eyebrow label="How It Works" />
+              </motion.div>
+
+              <motion.h2
+                variants={fadeUp}
+                className="max-w-[390px] text-[26px] font-semibold leading-[1.12] tracking-[-0.025em] text-[#1A1A1A] sm:text-[32px] lg:text-[38px]"
+              >
+                Transforming Your Space With Expert Guidance
+              </motion.h2>
+
+              <motion.p
+                variants={fadeUp}
+                className="mt-3.5 max-w-[460px] text-[13px] leading-[1.6] text-[#6B7280] sm:text-[13.5px]"
+              >
+                From initial laser measurements to spotless installation, our
+                four-step workflow keeps every project predictable and seamless.
+              </motion.p>
+
+              <motion.div
+                variants={fadeUp}
+                className="my-6 border-t border-[#DCDCDC]"
+                aria-hidden="true"
+              />
             </motion.div>
 
-            <motion.h2
-              variants={fadeUp}
-              className="max-w-[390px] text-[26px] font-semibold leading-[1.12] tracking-[-0.025em] text-[#1A1A1A] sm:text-[32px] lg:text-[38px]"
-            >
-              Transforming Your Space With Expert Guidance
-            </motion.h2>
-
-            <motion.p
-              variants={fadeUp}
-              className="mt-3.5 max-w-[460px] text-[13px] leading-[1.6] text-[#6B7280] sm:text-[13.5px]"
-            >
-              From initial laser measurements to spotless installation, our
-              four-step workflow keeps every project predictable and seamless.
-            </motion.p>
-
-            <motion.div
-              variants={fadeUp}
-              className="my-6 border-t border-[#DCDCDC]"
-              aria-hidden="true"
-            />
-
-            <motion.div
-              className="space-y-5"
-              variants={staggerGroup(0.09, 0.1)}
-            >
-              {PROCESS_STEPS.map((step) => (
+            <div className="space-y-5">
+              {PROCESS_STEPS.map((step, index) => (
                 <motion.div
                   key={step.number}
-                  variants={fadeUp}
+                  initial={{ opacity: 0, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.05 }}
+                  transition={{
+                    duration: 0.5,
+                    delay: index * 0.08,
+                    ease: EASE_ARCHITECTURAL,
+                  }}
                   className="flex items-start gap-3.5"
                 >
                   <span className="grid size-8 shrink-0 place-items-center rounded-full border border-[#D4D8DD] bg-white text-[11px] font-medium text-[#4B5563]">
@@ -81,8 +93,8 @@ export default function ProcessSection() {
                   </div>
                 </motion.div>
               ))}
-            </motion.div>
-          </motion.div>
+            </div>
+          </div>
         </div>
       </SectionShell>
     </section>
