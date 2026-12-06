@@ -20,7 +20,7 @@ export default function HeroSection() {
         transition={{ duration: 1.1, ease: EASE_ARCHITECTURAL }}
       >
         <Image
-          src="/images/hero-closet.jpg"
+          src="/hero/bg.png"
           alt="Custom walk-in closet interior with illuminated shaker cabinetry"
           fill
           priority
