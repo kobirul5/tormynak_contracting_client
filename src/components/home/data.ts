@@ -2,7 +2,7 @@ export interface FeatureHighlight {
   id: string;
   label: string;
   sublabel: string;
-  icon: "layout" | "shield" | "sparkles" | "clock";
+  icon: string;
 }
 
 export interface ProjectItem {
@@ -54,27 +54,27 @@ export interface TestimonialItem {
 export const FEATURES_STRIP: FeatureHighlight[] = [
   {
     id: "custom-fit",
-    label: "Tailored Design",
+    label: "Tailored Closets",
     sublabel: "Built to exact room dimensions",
-    icon: "layout",
+    icon: "/icons/1.png",
   },
   {
-    id: "built-to-last",
-    label: "Built To Last",
-    sublabel: "Furniture-grade cabinetry",
-    icon: "shield",
+    id: "custom-design",
+    label: "3D Custom Design",
+    sublabel: "Personalized layouts & finishes",
+    icon: "/icons/2.png",
   },
   {
-    id: "precision-craft",
-    label: "Smart Storage",
-    sublabel: "Integrated lighting & hardware",
-    icon: "sparkles",
+    id: "experience",
+    label: "20+ Years Craft",
+    sublabel: "Proven cabinetry expertise",
+    icon: "/icons/3.png",
   },
   {
-    id: "fast-install",
-    label: "Clean Install",
-    sublabel: "Completed in 1–2 days",
-    icon: "clock",
+    id: "expert-install",
+    label: "Expert Install",
+    sublabel: "Clean 1–2 day installation",
+    icon: "/icons/4.png",
   },
 ];
 
