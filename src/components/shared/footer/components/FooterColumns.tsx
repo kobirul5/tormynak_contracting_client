@@ -1,5 +1,5 @@
+import Image from "next/image";
 import Link from "next/link";
-import { TormynakMark } from "@/components/home/SectionPrimitives";
 
 const FOOTER_COLUMNS = [
   {
@@ -37,13 +37,16 @@ export default function FooterColumns() {
       <div className="sm:col-span-2 lg:col-span-1">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 text-[#111827] transition-opacity hover:opacity-80"
-          aria-label="Tormynak home"
+          className="inline-flex items-center transition-opacity hover:opacity-80"
+          aria-label="Tormynak Contracting home"
         >
-          <TormynakMark className="h-5 w-6" />
-          <span className="text-[16px] font-bold tracking-[0.06em] uppercase">
-            TORMYNAK
-          </span>
+          <Image
+            src="/logo/Mask group.png"
+            alt="Tormynak Contracting"
+            width={153}
+            height={37}
+            className="h-9 w-auto brightness-0"
+          />
         </Link>
 
         <p className="mt-4 max-w-[260px] text-[12px] leading-[1.65] text-[#6B7280]">

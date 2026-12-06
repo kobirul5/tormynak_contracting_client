@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
-import { TormynakMark } from "@/components/home/SectionPrimitives";
 import NavbarActions from "./NavbarActions";
 
 const NAV_LINKS = [
@@ -59,15 +59,19 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
       <div className="mx-auto flex h-20 w-full max-w-[1320px] items-center justify-between px-5 sm:px-8 lg:px-12">
         <Link
           href="/"
-          className={`inline-flex items-center gap-2 transition-opacity hover:opacity-80 ${
-            isDarkSurface ? "text-white" : "text-[#111827]"
-          }`}
-          aria-label="Tormynak home"
+          className="inline-flex items-center transition-opacity hover:opacity-80"
+          aria-label="Tormynak Contracting home"
         >
-          <TormynakMark className="h-5 w-6" />
-          <span className="text-[15px] font-bold tracking-[0.06em] uppercase">
-            TORMYNAK
-          </span>
+          <Image
+            src="/logo/Mask group.png"
+            alt="Tormynak Contracting"
+            width={153}
+            height={37}
+            priority
+            className={`h-8 w-auto transition-all duration-300 ${
+              isDarkSurface ? "" : "brightness-0"
+            }`}
+          />
         </Link>
 
         <nav
