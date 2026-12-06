@@ -28,7 +28,7 @@ export default function HeroSection() {
           className="object-cover object-center"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/20 to-black/75"
+          className="absolute inset-0 bg-[linear-gradient(to_top,rgba(12,15,20,0.78)_0%,rgba(12,15,20,0.38)_32%,rgba(12,15,20,0.08)_55%,transparent_75%)]"
           aria-hidden="true"
         />
       </motion.div>
