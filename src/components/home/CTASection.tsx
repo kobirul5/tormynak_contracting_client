@@ -25,14 +25,14 @@ export default function CTASection() {
         transition={{ duration: 1, ease: EASE_ARCHITECTURAL }}
       >
         <Image
-          src="/images/cta-bg.jpg"
+          src="/images/cta-bg.png"
           alt="Dark luxury dressing room with fluted walnut paneling and illuminated smoked-glass cabinets"
           fill
           sizes="100vw"
           className="object-cover object-center"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 to-black/35"
+          className="absolute inset-0 bg-gradient-to-r from-black/35 via-black/15 to-black/20"
           aria-hidden="true"
         />
       </motion.div>
