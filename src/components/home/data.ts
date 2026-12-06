@@ -38,7 +38,7 @@ export interface ProcessStep {
 }
 
 export interface WhyChooseItem {
-  icon: "ruler" | "layers" | "lightbulb" | "award";
+  icon: string;
   title: string;
   description: string;
 }
@@ -241,28 +241,28 @@ export const PROCESS_STEPS: ProcessStep[] = [
 
 export const WHY_CHOOSE_ITEMS: WhyChooseItem[] = [
   {
-    icon: "ruler",
-    title: "Tailored To Every Inch",
+    icon: "/icons/5.png",
+    title: "Tailored To Your Lifestyle",
     description:
-      "Every module is custom-sized around your walls, ceilings, and collection—never relying on generic stock gaps.",
+      "Every design is made to fit your space, routines, and personal taste.",
   },
   {
-    icon: "layers",
-    title: "Architectural Materials",
+    icon: "/icons/6.png",
+    title: "Premium Craftsmanship",
     description:
-      "Thick 3/4-inch thermally fused panels, solid dovetail drawers, and brushed metal rods built to stay rigid for decades.",
+      "Our trained designers know how to make every inch work harder.",
   },
   {
-    icon: "lightbulb",
-    title: "Thoughtful Lighting & Detail",
+    icon: "/icons/8.png",
+    title: "Locally Focused Manufacturing",
     description:
-      "Motion-activated warm LED channels, concealed hampers, and lined jewelry trays elevate daily routines.",
+      "Built with quality control, faster timelines, and support for local jobs.",
   },
   {
-    icon: "award",
-    title: "Lifetime Peace Of Mind",
+    icon: "/icons/7.png",
+    title: "Guaranteed Workmanship",
     description:
-      "Backed by our transferable structural warranty and dedicated white-glove service from sketch to install.",
+      "We support every installation with a dependable, long-lasting full-service warranty.",
   },
 ];
 

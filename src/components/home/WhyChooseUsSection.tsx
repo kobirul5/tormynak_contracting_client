@@ -2,8 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "motion/react";
-import { Award, Layers, Lightbulb, Ruler } from "lucide-react";
-import { WHY_CHOOSE_ITEMS, type WhyChooseItem } from "./data";
+import { WHY_CHOOSE_ITEMS } from "./data";
 import {
   EASE_ARCHITECTURAL,
   fadeUp,
@@ -11,13 +10,6 @@ import {
   staggerGroup,
 } from "./motion";
 import { Eyebrow, SectionShell } from "./SectionPrimitives";
-
-const ICON_MAP: Record<WhyChooseItem["icon"], typeof Ruler> = {
-  ruler: Ruler,
-  layers: Layers,
-  lightbulb: Lightbulb,
-  award: Award,
-};
 
 export default function WhyChooseUsSection() {
   return (
@@ -37,14 +29,14 @@ export default function WhyChooseUsSection() {
           className="object-cover object-center"
         />
         <div
-          className="absolute inset-0 bg-black/62"
+          className="absolute inset-0 bg-black/55"
           aria-hidden="true"
         />
       </motion.div>
 
       <SectionShell className="relative z-10">
         <motion.div
-          className="mx-auto mb-12 max-w-[540px] text-center sm:mb-14"
+          className="mx-auto mb-12 max-w-[460px] text-center sm:mb-14"
           variants={staggerGroup(0.08)}
           initial="hidden"
           whileInView="visible"
@@ -57,7 +49,7 @@ export default function WhyChooseUsSection() {
             variants={fadeUp}
             className="text-[28px] font-medium leading-[1.15] tracking-[-0.025em] text-white sm:text-[36px] lg:text-[40px]"
           >
-            The Difference In Every Detail At Work
+            The Reasons Homeowners Prefer Our Work
           </motion.h2>
         </motion.div>
 
@@ -68,29 +60,30 @@ export default function WhyChooseUsSection() {
           whileInView="visible"
           viewport={SECTION_VIEWPORT}
         >
-          {WHY_CHOOSE_ITEMS.map((item) => {
-            const Icon = ICON_MAP[item.icon];
-            return (
-              <motion.div
-                key={item.title}
-                variants={fadeUp}
-                className="flex min-h-[220px] flex-col justify-between bg-[#F4F5F7] p-6 transition-transform duration-300 hover:-translate-y-1 sm:min-h-[250px] sm:p-7"
-              >
-                <span className="grid size-9 place-items-center rounded-[3px] bg-white text-[#1F4A73] shadow-xs">
-                  <Icon className="size-4.5 stroke-[1.75]" aria-hidden="true" />
-                </span>
+          {WHY_CHOOSE_ITEMS.map((item) => (
+            <motion.div
+              key={item.title}
+              variants={fadeUp}
+              className="flex min-h-[220px] flex-col justify-between bg-[#F4F5F7] p-6 transition-transform duration-300 hover:-translate-y-1 sm:min-h-[250px] sm:p-7"
+            >
+              <Image
+                src={item.icon}
+                alt=""
+                width={32}
+                height={32}
+                className="size-8 shrink-0 object-contain"
+              />
 
-                <div className="mt-10">
-                  <h3 className="text-[16px] font-semibold leading-[1.25] tracking-[-0.01em] text-[#111827]">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2.5 text-[12px] leading-[1.6] text-[#6B7280] sm:text-[13px]">
-                    {item.description}
-                  </p>
-                </div>
-              </motion.div>
-            );
-          })}
+              <div className="mt-10">
+                <h3 className="text-[16px] font-semibold leading-[1.25] tracking-[-0.01em] text-[#111827]">
+                  {item.title}
+                </h3>
+                <p className="mt-2.5 text-[12px] leading-[1.6] text-[#6B7280] sm:text-[13px]">
+                  {item.description}
+                </p>
+              </div>
+            </motion.div>
+          ))}
         </motion.div>
       </SectionShell>
     </section>
