@@ -7,8 +7,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Solenzé",
-  description: "Solenzé web application",
+  title: "Tormynak | Custom Closets & Home Storage Solutions",
+  description:
+    "Architectural custom closets, built-in wardrobes, and tailored home storage systems crafted to fit your life.",
 };
 
 export default function RootLayout({
@@ -17,8 +18,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={plusJakartaSans.className}>
-      <body className="min-h-screen antialiased">{children}</body>
+    <html
+      lang="en"
+      className={`${plusJakartaSans.className} scroll-smooth scroll-pt-20`}
+    >
+      <body className="min-h-screen bg-white text-[#111827] antialiased">
+        {children}
+      </body>
     </html>
   );
 }

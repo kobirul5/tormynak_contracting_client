@@ -1,50 +1,96 @@
 import Link from "next/link";
+import { TormynakMark } from "@/components/home/SectionPrimitives";
 
 const FOOTER_COLUMNS = [
   {
-    heading: "Product",
+    heading: "Quick Links",
     links: [
-      { label: "Coming soon", href: "/coming-soon" },
+      { label: "Home", href: "/#home" },
+      { label: "About Us", href: "/#about" },
+      { label: "Projects", href: "/#projects" },
+      { label: "Process", href: "/#process" },
     ],
   },
   {
-    heading: "Company",
+    heading: "Services",
     links: [
-      { label: "About us", href: "/coming-soon" },
-      { label: "Careers", href: "/coming-soon" },
-      { label: "Journal", href: "/coming-soon" },
+      { label: "Walk-In Closets", href: "/#solutions" },
+      { label: "Reach-In Closets", href: "/#solutions" },
+      { label: "Pantry Systems", href: "/#solutions" },
+      { label: "Home Offices", href: "/#solutions" },
     ],
   },
   {
-    heading: "Support",
+    heading: "Contact Info",
     links: [
-      { label: "Help center", href: "/coming-soon" },
-      { label: "FAQs", href: "/coming-soon" },
-      { label: "Contact us", href: "mailto:hello@solenze.example" },
+      { label: "(555) 234-8910", href: "tel:+15552348910" },
+      { label: "hello@tormynak.com", href: "mailto:hello@tormynak.com" },
+      { label: "1420 Oak Ridge Ave, Suite 200", href: "/coming-soon" },
+      { label: "Book Consultation", href: "/coming-soon" },
     ],
   },
 ];
 
 export default function FooterColumns() {
   return (
-    <div className="grid grid-cols-[1.8fr_1fr_1fr_1fr] gap-10 py-[58px] pb-[45px] max-[850px]:gap-6 max-[620px]:grid-cols-2 max-[620px]:gap-x-5 max-[620px]:gap-y-8 max-[620px]:py-[42px] max-[620px]:pb-8">
-      <div className="max-[620px]:col-span-full">
-        <Link href="/coming-soon" className="inline-flex items-center transition-opacity hover:opacity-80" aria-label="Solenzé home">
-          <span className="font-serif text-[26px] leading-none font-semibold tracking-[0.035em] text-[#111113]">SOLENZÉ</span>
+    <div className="grid grid-cols-1 gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1fr] lg:py-16">
+      <div className="sm:col-span-2 lg:col-span-1">
+        <Link
+          href="/"
+          className="inline-flex items-center gap-2 text-[#111827] transition-opacity hover:opacity-80"
+          aria-label="Tormynak home"
+        >
+          <TormynakMark className="h-5 w-6" />
+          <span className="text-[16px] font-bold tracking-[0.06em] uppercase">
+            TORMYNAK
+          </span>
         </Link>
-        <p className="my-4 text-[11px] leading-[1.65] text-[#788594] max-[620px]:my-3">Your money, in good hands.<br />A secure digital wallet for everyday life.</p>
-        <div className="flex gap-[9px]">
-          <a className="grid size-8 place-items-center rounded-full border border-[#e0e6ec] text-[11px] font-bold text-[#425166]" href="/coming-soon" aria-label="Instagram">ig</a>
-          <a className="grid size-8 place-items-center rounded-full border border-[#e0e6ec] text-[11px] font-bold text-[#425166]" href="/coming-soon" aria-label="LinkedIn">in</a>
-          <a className="grid size-8 place-items-center rounded-full border border-[#e0e6ec] text-[11px] font-bold text-[#425166]" href="/coming-soon" aria-label="X">𝕏</a>
+
+        <p className="mt-4 max-w-[260px] text-[12px] leading-[1.65] text-[#6B7280]">
+          Custom closets, architectural built-ins, and smart home storage
+          systems crafted to fit your life.
+        </p>
+
+        <div className="mt-5 flex items-center gap-2.5">
+          <Link
+            className="grid size-8 place-items-center rounded-sm border border-[#D1D5DB] bg-white text-[11px] font-semibold text-[#374151] transition-colors hover:border-[#1F4A73] hover:text-[#1F4A73]"
+            href="/coming-soon"
+            aria-label="Instagram"
+          >
+            IG
+          </Link>
+          <Link
+            className="grid size-8 place-items-center rounded-sm border border-[#D1D5DB] bg-white text-[11px] font-semibold text-[#374151] transition-colors hover:border-[#1F4A73] hover:text-[#1F4A73]"
+            href="/coming-soon"
+            aria-label="LinkedIn"
+          >
+            IN
+          </Link>
+          <Link
+            className="grid size-8 place-items-center rounded-sm border border-[#D1D5DB] bg-white text-[11px] font-semibold text-[#374151] transition-colors hover:border-[#1F4A73] hover:text-[#1F4A73]"
+            href="/coming-soon"
+            aria-label="Pinterest"
+          >
+            PT
+          </Link>
         </div>
       </div>
+
       {FOOTER_COLUMNS.map((column) => (
         <div key={column.heading}>
-          <h3 className="my-[5px] mb-[19px] text-[13px] font-semibold">{column.heading}</h3>
-          <ul className="m-0 list-none p-0 text-[10px] text-[#788594]">
+          <h3 className="mb-4 text-[13px] font-semibold text-[#111827]">
+            {column.heading}
+          </h3>
+          <ul className="space-y-2.5 text-[12px] text-[#6B7280]">
             {column.links.map((link) => (
-              <li className="mt-[13px] first:mt-0" key={link.label}><Link className="transition-colors hover:text-[#087ef5]" href={link.href}>{link.label}</Link></li>
+              <li key={link.label}>
+                <Link
+                  className="transition-colors hover:text-[#1F4A73]"
+                  href={link.href}
+                >
+                  {link.label}
+                </Link>
+              </li>
             ))}
           </ul>
         </div>

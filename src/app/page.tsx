@@ -1,7 +1,5 @@
+import HomePage from "@/components/home/HomePage";
+
 export default function Page() {
-  return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p>Home</p>
-    </main>
-  );
+  return <HomePage />;
 }
