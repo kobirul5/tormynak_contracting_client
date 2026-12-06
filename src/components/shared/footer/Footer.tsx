@@ -1,5 +1,5 @@
+import Image from "next/image";
 import Link from "next/link";
-import { TormynakMark } from "@/components/home/SectionPrimitives";
 import FooterColumns from "./components/FooterColumns";
 
 export default function Footer() {
@@ -27,16 +27,19 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Giant architectural watermark matching the reference footer */}
+      {/* Giant architectural watermark */}
       <div
-        className="pointer-events-none select-none overflow-hidden pt-2 text-black/[0.06]"
+        className="pointer-events-none select-none overflow-hidden pt-2"
         aria-hidden="true"
       >
-        <div className="mx-auto flex w-full max-w-[1440px] items-center justify-center gap-3 px-2 sm:gap-5">
-          <TormynakMark className="h-[11vw] w-[14vw] shrink-0" />
-          <span className="text-[13.5vw] font-bold italic leading-[0.8] tracking-[-0.03em]">
-            TORMYNAK
-          </span>
+        <div className="mx-auto w-full max-w-[1440px] px-2">
+          <Image
+            src="/logo/logo_footer.png"
+            alt=""
+            width={1438}
+            height={159}
+            className="h-auto w-full object-contain"
+          />
         </div>
       </div>
     </footer>

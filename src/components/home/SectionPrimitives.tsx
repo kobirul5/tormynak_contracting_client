@@ -41,29 +41,3 @@ export function Eyebrow({
     </div>
   );
 }
-
-export function TormynakMark({
-  className = "size-6",
-}: {
-  className?: string;
-}) {
-  return (
-    <svg
-      viewBox="0 0 32 24"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className={className}
-      aria-hidden="true"
-    >
-      <path
-        d="M2 3H20L17.5 7.5H12.5L8.5 21H3.8L7.8 7.5H2V3Z"
-        fill="currentColor"
-      />
-      <path
-        d="M19.5 3H30L27.5 7.5H23.2L19.2 21H14.5L19.5 3Z"
-        fill="currentColor"
-        fillOpacity="0.82"
-      />
-    </svg>
-  );
-}
