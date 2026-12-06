@@ -28,7 +28,7 @@ export default function HeroSection() {
           className="object-cover object-center"
         />
         <div
-          className="absolute inset-0 bg-[linear-gradient(to_top,rgba(12,15,20,0.78)_0%,rgba(12,15,20,0.38)_32%,rgba(12,15,20,0.08)_55%,transparent_75%)]"
+          className="absolute inset-0 bg-[linear-gradient(to_top,rgba(255,255,255,0.48)_0%,rgba(255,255,255,0.24)_30%,rgba(255,255,255,0.08)_55%,transparent_78%)]"
           aria-hidden="true"
         />
       </motion.div>
@@ -42,16 +42,16 @@ export default function HeroSection() {
         >
           <motion.h1
             variants={fadeUp}
-            className="max-w-[560px] text-[34px] font-medium leading-[1.1] tracking-[-0.025em] text-white sm:text-[46px] lg:text-[54px]"
+            className="max-w-[560px] text-[34px] font-bold leading-[1.1] tracking-[-0.025em] text-white drop-shadow-[0_2px_14px_rgba(0,0,0,0.55)] sm:text-[46px] lg:text-[54px]"
           >
             Custom Closets And Home Storage Made To Fit Your Life
           </motion.h1>
 
           <motion.div
             variants={fadeUp}
-            className="flex max-w-[440px] flex-col items-start gap-5 lg:ml-auto"
+            className="flex max-w-[480px] flex-col items-start gap-5 lg:ml-auto"
           >
-            <p className="text-[14px] leading-[1.65] text-white/85 sm:text-[15px]">
+            <p className="text-[16px] leading-[1.6] text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)] sm:text-[18px] lg:text-[19px]">
               Architectural walk-in wardrobes, built-in cabinetry, and tailored
               storage systems crafted to bring calm order and lasting value to
               every room in your home.
