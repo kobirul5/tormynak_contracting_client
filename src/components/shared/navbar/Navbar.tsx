@@ -7,11 +7,11 @@ import { AnimatePresence, motion } from "motion/react";
 import NavbarActions from "./NavbarActions";
 
 const NAV_LINKS = [
-  { label: "Home", href: "/#home" },
   { label: "About", href: "/#about" },
+  { label: "Services", href: "/#solutions" },
   { label: "Projects", href: "/#projects" },
-  { label: "Solutions", href: "/#solutions" },
-  { label: "Process", href: "/#process" },
+  { label: "Contact", href: "/#contact" },
+  { label: "Careers & Partnership", href: "/coming-soon" },
 ];
 
 interface NavbarProps {
@@ -40,7 +40,7 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
       : variant === "hero"
         ? isScrolled
           ? "bg-white/95 border-b border-black/8 backdrop-blur-md shadow-xs"
-          : "bg-gradient-to-b from-black/45 to-transparent"
+          : "bg-black/15 border-b border-white/20 backdrop-blur-[2px]"
         : isScrolled
           ? "bg-white/95 border-b border-black/8 backdrop-blur-md shadow-xs"
           : "bg-transparent";
@@ -76,13 +76,13 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
 
         <nav
           aria-label="Primary"
-          className="hidden items-center gap-7 md:flex lg:gap-9"
+          className="hidden items-center gap-5 md:flex lg:gap-8"
         >
           {NAV_LINKS.map((item) => (
             <Link
               key={item.label}
               href={item.href}
-              className={`text-[13px] font-medium tracking-[0.01em] transition-colors ${linkHoverTone}`}
+              className={`whitespace-nowrap text-[13px] font-medium tracking-[0.01em] transition-colors ${linkHoverTone}`}
             >
               {item.label}
             </Link>
@@ -126,9 +126,9 @@ export default function Navbar({ variant = "light" }: NavbarProps) {
               <Link
                 href="/#contact"
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="mt-2 inline-flex items-center justify-center rounded-[3px] bg-[#1F4A73] px-5 py-2.5 text-xs font-semibold tracking-wide text-white transition-colors hover:bg-[#173A5C]"
+                className="mt-2 inline-flex items-center justify-center rounded-[2px] bg-[#244970] px-5 py-2.5 text-xs font-semibold tracking-wide text-white transition-colors hover:bg-[#1B3A5B]"
               >
-                Get A Quote
+                Book A Service
               </Link>
             </div>
           </motion.div>

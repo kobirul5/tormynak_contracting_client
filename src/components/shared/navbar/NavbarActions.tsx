@@ -18,9 +18,9 @@ export default function NavbarActions({
     <div className="flex items-center gap-3">
       <Link
         href="/#contact"
-        className="hidden h-9 items-center justify-center rounded-[3px] bg-[#1F4A73] px-4 text-[12px] font-medium tracking-[0.02em] text-white transition-colors hover:bg-[#173A5C] md:inline-flex"
+        className="hidden h-11 items-center justify-center whitespace-nowrap rounded-[2px] bg-[#244970] px-6 text-[12px] font-medium tracking-[0.01em] text-white transition-colors hover:bg-[#1B3A5B] md:inline-flex"
       >
-        Get A Quote
+        Book A Service
       </Link>
       <button
         type="button"
